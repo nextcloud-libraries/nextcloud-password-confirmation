@@ -3,10 +3,11 @@
 # WebSpider <nils@familievogels.nl>, 2024
 # Stephan Paternotte <stephan@paternottes.net>, 2025
 # Sebastiaan Veld <sebastiaan.veld@virtfields.nl>, 2026
+# Bram Stoelinga, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Sebastiaan Veld <sebastiaan.veld@virtfields.nl>, 2026\n"
+"Last-Translator: Bram Stoelinga, 2026\n"
 "Language-Team: Dutch (https://app.transifex.com/nextcloud/teams/64236/nl/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: nl\n"
@@ -25,6 +26,9 @@ msgstr "Bevestigen"
 
 msgid "Password"
 msgstr "Wachtwoord"
+
+msgid "Please confirm your password to proceed."
+msgstr "Bevestig je wachtwoord om door te gaan."
 
 msgid "Please enter your password"
 msgstr "Voer je wachtwoord in"
