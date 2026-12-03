@@ -19,7 +19,7 @@ msgstr "Authenticatie vereist"
 #. TRANSLATORS: This is a status message, shown when the system is checking
 #. the users password
 msgid "Checking password …"
-msgstr "Wachtwoord controleren…"
+msgstr "Wachtwoord controleren …"
 
 msgid "Confirm"
 msgstr "Bevestigen"
