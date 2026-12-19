@@ -41,7 +41,7 @@
     "@nextcloud/auth": "^2.6.0",
     "@nextcloud/axios": "^2.6.0",
     "@nextcloud/dialogs": "^6.4.3",
-    "@nextcloud/l10n": "^3.4.1",
+    "@nextcloud/l10n": "^3.5.0",
     "@nextcloud/router": "^3.2.0"
   },
   "peerDependencies": {
