@@ -1,0 +1,39 @@
+# Translators:
+# Iametza Interaktiboa, 2026
+# 
+msgid ""
+msgstr ""
+"Last-Translator: Iametza Interaktiboa, 2026\n"
+"Language-Team: Basque (https://app.transifex.com/nextcloud/teams/64236/eu/)\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: eu\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Authentication required"
+msgstr "Autentifikazioa behar da"
+
+#. TRANSLATORS: This is a status message, shown when the system is checking
+#. the users password
+msgid "Checking password …"
+msgstr "Pasahitza egiaztatzen …"
+
+msgid "Confirm"
+msgstr "Berretsi"
+
+msgid "Password"
+msgstr "Pasahitza"
+
+msgid "Please confirm your password to proceed."
+msgstr "Berretsi zure pasahitza jarraitzeko."
+
+msgid "Please enter your password"
+msgstr "Sartu zure pasahitza"
+
+msgid ""
+"This action needs authentication, please confirm it by entering your "
+"password."
+msgstr ""
+"Ekintza honek autentifikazioa behar du; berretsi zure pasahitza sartuz."
+
+msgid "Wrong password"
+msgstr "Pasahitz okerra"
