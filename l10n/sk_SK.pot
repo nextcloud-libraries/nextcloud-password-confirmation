@@ -1,10 +1,11 @@
 # Translators:
 # Jozef Gaal <preklady@mayday.sk>, 2024
 # Anton Krajcik <vawaver@gmail.com>, 2025
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Anton Krajcik <vawaver@gmail.com>, 2025\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Slovak (Slovakia) (https://app.transifex.com/nextcloud/teams/64236/sk_SK/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: sk_SK\n"
@@ -23,6 +24,9 @@ msgstr "Potvrdiť"
 
 msgid "Password"
 msgstr "Heslo"
+
+msgid "Please confirm your password to proceed."
+msgstr "Pre pokračovanie potvrďte svoje heslo."
 
 msgid "Please enter your password"
 msgstr "Zadajte prosím svoje heslo"
