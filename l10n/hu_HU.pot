@@ -2,10 +2,11 @@
 # Joas Schilling, 2024
 # Gyuris Gellért <jobel@ujevangelizacio.hu>, 2024
 # Balázs Meskó <meskobalazs@mailbox.org>, 2026
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Balázs Meskó <meskobalazs@mailbox.org>, 2026\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Hungarian (Hungary) (https://app.transifex.com/nextcloud/teams/64236/hu_HU/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: hu_HU\n"
@@ -24,6 +25,9 @@ msgstr "Jóváhagyás"
 
 msgid "Password"
 msgstr "Jelszó"
+
+msgid "Please confirm your password to proceed."
+msgstr "A folytatáshoz erősítse meg a jelszavát."
 
 msgid "Please enter your password"
 msgstr "Adja meg a jelszavát"
