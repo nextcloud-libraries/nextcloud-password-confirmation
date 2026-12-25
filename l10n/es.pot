@@ -1,10 +1,11 @@
 # Translators:
 # Joas Schilling, 2024
 # Julio C. Ortega, 2025
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Julio C. Ortega, 2025\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/nextcloud/teams/64236/es/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: es\n"
@@ -23,6 +24,9 @@ msgstr "Confirmar"
 
 msgid "Password"
 msgstr "Contraseña"
+
+msgid "Please confirm your password to proceed."
+msgstr "Confirme su contraseña para continuar."
 
 msgid "Please enter your password"
 msgstr "Por favor, Introduzca su contraseña"
