@@ -2,10 +2,11 @@
 # Joas Schilling, 2024
 # Faisal Alghamdi, 2024
 # shams h, 2026
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: shams h, 2026\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Arabic (https://app.transifex.com/nextcloud/teams/64236/ar/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: ar\n"
@@ -24,6 +25,9 @@ msgstr "تأكيد"
 
 msgid "Password"
 msgstr "كلمة المرور"
+
+msgid "Please confirm your password to proceed."
+msgstr "يُرجى تأكيد كلمة المرور للمتابعة."
 
 msgid "Please enter your password"
 msgstr "يرجى إدخال كلمة المرور الخاصة بك"
