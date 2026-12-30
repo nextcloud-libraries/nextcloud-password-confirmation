@@ -1,9 +1,10 @@
 # Translators:
 # artur25 <arturdiogo1997@hotmail.com>, 2025
+# Ricardo Simões <xmcorporation@gmail.com>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: artur25 <arturdiogo1997@hotmail.com>, 2025\n"
+"Last-Translator: Ricardo Simões <xmcorporation@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Portugal) (https://app.transifex.com/nextcloud/teams/64236/pt_PT/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: pt_PT\n"
@@ -22,6 +23,9 @@ msgstr "Confirmar"
 
 msgid "Password"
 msgstr "Palavra-passe"
+
+msgid "Please confirm your password to proceed."
+msgstr "Por favor confirme a sua palavra-passe para prosseguir."
 
 msgid "Please enter your password"
 msgstr "Introduza a sua palavra-passe, por favor"
