@@ -53,7 +53,7 @@ describe('isConfirmationError', () => {
 		const error = {
 			response: {
 				headers: {
-					'X-NC-Auth-NotConfirmed': 'true',
+					'x-nc-auth-notconfirmed': 'true',
 				},
 				status: 403,
 			},

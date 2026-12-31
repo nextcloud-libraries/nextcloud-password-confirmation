@@ -25,7 +25,8 @@ export function isConfirmationError(error: unknown): boolean {
 	}
 
 	// https://github.com/nextcloud/server/pull/58869
-	const hasConfirmationHeader = error.response.headers?.['X-NC-Auth-NotConfirmed'] === 'true'
+	const hasConfirmationHeader =
+		error.response.headers?.['x-nc-auth-notconfirmed'] === 'true'
 	logger.debug('Handle modern confirmation error based on header', { hasConfirmationHeader })
 	return hasConfirmationHeader
 }
